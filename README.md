@@ -77,7 +77,9 @@ npm run preview
 
 The production build in `dist/` can be deployed to Vercel or Netlify
 (framework preset: Vite, build command `npm run build`, output directory `dist`).
-No live deployment is linked from this README yet.
+**Live site:** https://personal-portfolio-woad-sigma.vercel.app/
+
+**GitHub:** https://github.com/I-am-Nibir/personal-portfolio
 
 ## Screenshots
 
